@@ -5,13 +5,15 @@ meta {
 }
 
 post {
-  url: http://178.57.127.226/CitizensAppealsAPI/hs/mango/events/call
-  body: json
+  url: https://c1.eds76.ru/CitizensAppealsAPI/hs/mango/events/call
+  body: text
   auth: inherit
 }
 
 headers {
-  ~api-key: 7d03ff89-dd8a-467d-97ff-0264d1af04df
+  api-key: 7d03ff89-dd8a-467d-97ff-0264d1af04df
+  content-type: application/x-www-form-urlencoded
+  x-secret: 
 }
 
 body:json {
@@ -21,6 +23,14 @@ body:json {
       "incidentAddress": "Ярославская обл, Первомайский р-н, п. ж/д ст. Скалино, поселок Лесоучастка, д 29",
       "appealTypeId": "00000286"
   }
+}
+
+body:text {
+  vpbx_api_key=9wk4u3qrxeoy0a514u67fnxb0clpx6cx&sign=39ef35af929cfd67a2d4ac16c54975f46b79ca19565d1fbad4ffb551feea7dd8&json=%7B%22entry_id%22%3A%22Mjg1NzEzNDA5NDM%3D%22%2C%22call_id%22%3A%22MToxMDIyNjY2OTozMjE6MTU5NTYyMTg0NA%3D%3D%22%2C%22timestamp%22%3A1796115948%2C%22seq%22%3A2%2C%22call_state%22%3A%22Connected%22%2C%22location%22%3A%22abonent%22%2C%22from%22%3A%7B%22number%22%3A%2279304012945%22%2C%22taken_from_call_id%22%3A%22MToxMDIyNjY2OTozMjE6MTU5NTYyMTU4OTox%22%2C%22line_number%22%3A%22sip%3Auser3%40vpbx400342419.mangosip.ru%22%7D%2C%22to%22%3A%7B%22extension%22%3A%22881%22%2C%22number%22%3A%22sip%3Auser6%40vpbx400342419.mangosip.ru%22%2C%22line_number%22%3A%22sip%3Auser3%40vpbx400342419.mangosip.ru%22%2C%22acd_group%22%3A%22200%22%7D%2C%22dct%22%3A%7B%22type%22%3A0%7D%2C%22sip_call_id%22%3A%22SDbm-ClCRYvUfv89k%4010.243.214.46%22%7D
+}
+
+body:form-urlencoded {
+  vpbx_api_key: vpbx_api_key=9wk4u3qrxeoy0a514u67fnxb0clpx6cx&sign=39ef35af929cfd67a2d4ac16c54975f46b79ca19565d1fbad4ffb551feea7dd8&json=%7B%22entry_id%22%3A%22Mjg1NzEzNDA5NDM%3D%22%2C%22call_id%22%3A%22MToxMDIyNjY2OTozMjE6MTU5NTYyMTg0NA%3D%3D%22%2C%22timestamp%22%3A1796115948%2C%22seq%22%3A2%2C%22call_state%22%3A%22Connected%22%2C%22location%22%3A%22abonent%22%2C%22from%22%3A%7B%22number%22%3A%2279304012945%22%2C%22taken_from_call_id%22%3A%22MToxMDIyNjY2OTozMjE6MTU5NTYyMTU4OTox%22%2C%22line_number%22%3A%22sip%3Auser3%40vpbx400342419.mangosip.ru%22%7D%2C%22to%22%3A%7B%22extension%22%3A%22881%22%2C%22number%22%3A%22sip%3Auser6%40vpbx400342419.mangosip.ru%22%2C%22line_number%22%3A%22sip%3Auser3%40vpbx400342419.mangosip.ru%22%2C%22acd_group%22%3A%22200%22%7D%2C%22dct%22%3A%7B%22type%22%3A0%7D%2C%22sip_call_id%22%3A%22SDbm-ClCRYvUfv89k%4010.243.214.46%22%7D
 }
 
 settings {

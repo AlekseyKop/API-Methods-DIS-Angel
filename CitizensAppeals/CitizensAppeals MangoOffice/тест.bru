@@ -1,0 +1,26 @@
+meta {
+  name: тест
+  type: http
+  seq: 11
+}
+
+post {
+  url: http://185.40.77.81:4455/CitizensAppealsAPITest/hs/mango/events/call
+  body: json
+  auth: inherit
+}
+
+headers {
+  api-key: 21728421-e499-4622-9429-83b660e3c689
+  content-type: application/json
+  x-secret:  
+}
+
+body:json {
+  vpbx_api_key=9wk4u3qrxeoy0a514u67fnxb0clpx6cx&sign=01d75afd236019b3367833977a21c796a2ce62f26eb30e2cc62fe13ddea851ef&json=%7B%22entry_id%22%3A%22MjYzODY1MTk4MDI%3D%22%2C%22product_id%22%3A400342419%2C%22user_id%22%3A405719983%2C%22timestamp%22%3A1775139748%2C%22recording_id%22%3A%22MToxMDIyNjY2OToyNjM4NjUxOTgwMjow%22%2C%20%22call_id%22%3A%2221728421e4994622942983b660e3c689%22%2C%22call_state%22%3A%22Connected%22%2C%22to%22%3A%7B%22line_number%22%3Atrue%2C%20%22extension%22%3A%2012%7D%2C%22from%22%3A%7B%22number%22%3A%2279304012945%22%7D%7D
+}
+
+settings {
+  encodeUrl: false
+  forwardAuthorizationHeader: false
+}
